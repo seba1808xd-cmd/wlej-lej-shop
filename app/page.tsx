@@ -53,6 +53,9 @@ export default function StorePage() {
           różnymi epokami i stylami – od średniowiecza, przez post-apo, po cyberpunk.
         </p>
       </section>
+	  
+	  
+	  
 				<div className="bg-neutral-800 p-6 rounded-2xl shadow-md">
 				<h3 className="font-bold">Adrian Szczypior.</h3>
 			<p className="italic text-neutral-300 mb-4">
