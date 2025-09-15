@@ -64,7 +64,7 @@ export default function StorePage() {
           <div className="bg-neutral-800 p-6 rounded-2xl shadow-md">
 				<h3 className="font-bold">Adrian Szczypior.</h3>
 			<p className="italic text-neutral-300 mb-4">
-			„Dałbym 5 gwiazek ale nie mogę się kulik nie pozwala mi się zadawać z wami.”
+			„Dałbym 5 gwiazek ale nie mogę bo kulik nie pozwala mi się zadawać z wami.”
 		</p>
 		<p className="text-yellow-400">★★★☆☆</p>
 		</div>
