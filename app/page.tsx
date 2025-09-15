@@ -45,6 +45,42 @@ export default function StorePage() {
           ))}
         </div>
       </section>
+	        <section className="p-8 bg-neutral-800 mt-12 rounded-2xl">
+        <h2 className="text-3xl font-bold mb-6">O nas</h2>
+        <p className="text-neutral-300 max-w-3xl mx-auto">
+          WLEJ&LEJ to marka stworzona z myślą o wszystkich, którzy chcą łączyć wyjątkowy design
+          z praktycznością. Nasze pojemniki powstają w limitowanych edycjach inspirowanych
+          różnymi epokami i stylami – od średniowiecza, przez post-apo, po cyberpunk.
+        </p>
+      </section>
+
+      <section className="p-8 mt-12">
+        <h2 className="text-3xl font-bold mb-6">Opinie klientów</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="bg-neutral-800 p-6 rounded-2xl shadow-md">
+            <h3 className="font-bold">Anna K.</h3>
+            <p className="italic text-neutral-300 mb-4">
+              „Świetna jakość! Cyberpunk Edition robi furorę na każdej imprezie.”
+            </p>
+            <p className="text-yellow-400">★★★★★</p>
+          </div>
+          <div className="bg-neutral-800 p-6 rounded-2xl shadow-md">
+            <h3 className="font-bold">Michał P.</h3>
+            <p className="italic text-neutral-300 mb-4">
+              „Post-Apo wygląda jakby przeżył 200 lat – idealny klimat do mojego baru.”
+            </p>
+            <p className="text-yellow-400">★★★★☆</p>
+          </div>
+          <div className="bg-neutral-800 p-6 rounded-2xl shadow-md">
+            <h3 className="font-bold">Kasia W.</h3>
+            <p className="italic text-neutral-300 mb-4">
+              „Wiedźmin Edition to must-have dla fanów. Polecam!”
+            </p>
+            <p className="text-yellow-400">★★★★★</p>
+          </div>
+        </div>
+      </section>
+
     </div>
   );
 }
