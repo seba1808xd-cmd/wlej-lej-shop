@@ -56,18 +56,20 @@ export default function StorePage() {
 	  
 	  
 	  
-				<div className="bg-neutral-800 p-6 rounded-2xl shadow-md">
+		
+
+      <section className="p-8 mt-12">
+        <h2 className="text-3xl font-bold mb-6">Opinie klientów</h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="bg-neutral-800 p-6 rounded-2xl shadow-md">
 				<h3 className="font-bold">Adrian Szczypior.</h3>
 			<p className="italic text-neutral-300 mb-4">
 			„Dałbym 5 gwiazek ale nie mogę się kulik nie pozwala mi się zadawać z wami.”
 		</p>
 		<p className="text-yellow-400">★★★☆☆</p>
 		</div>
-
-      <section className="p-8 mt-12">
-        <h2 className="text-3xl font-bold mb-6">Opinie klientów</h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div className="bg-neutral-800 p-6 rounded-2xl shadow-md">
+		  
+		  <div className="bg-neutral-800 p-6 rounded-2xl shadow-md">
             <h3 className="font-bold">Anna K.</h3>
             <p className="italic text-neutral-300 mb-4">
               „Świetna jakość! Cyberpunk Edition robi furorę na każdej imprezie.”
